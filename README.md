@@ -56,4 +56,4 @@ Navneet Chinchole
 
 - GitHub: https://github.com/navneetchinchole04
   
-- LinkedIn: linkedin.com/in/navneet-chinchole-b28b5b259/
+- LinkedIn: https://www.linkedin.com/in/navneet-chinchole-b28b5b259/
